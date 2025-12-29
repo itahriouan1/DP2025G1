@@ -1,0 +1,15 @@
+{
+    "name": "hp/connexionsingleton",
+    "autoload": {
+        "psr-4": {
+            "src\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "zakaria itahriouan",
+            "email": "z.itahriouan@umi.ac.ma"
+        }
+    ],
+    "require": {}
+}
